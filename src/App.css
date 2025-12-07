@@ -1,0 +1,170 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #4e54c8, #8f94fb);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.password-generator {
+    background: rgba(255, 255, 255, 0.15);
+    padding: 30px 35px;
+    width: 420px;
+    max-width: 100%;
+    border-radius: 16px;
+    backdrop-filter: blur(12px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.25);
+    animation: fadeIn .7s ease;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.password-generator h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #fff;
+    letter-spacing: 1px;
+}
+
+.output {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.output input {
+    flex: 1;
+    padding: 12px;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+    background: rgba(255, 255, 255, 0.25);
+    font-size: 15px;
+    color: #fff;
+}
+
+.output input::placeholder {
+    color: rgba(255, 255, 255, 0.7);
+}
+
+.output button {
+    padding: 12px 15px;
+    background: #ffffff;
+    color: #4e54c8;
+    border: none;
+    outline: none;
+    cursor: pointer;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.output button:hover {
+    background: #f3f3f3;
+    transform: scale(1.05);
+}
+
+.password-generator p {
+    color: #fff;
+    font-size: 15px;
+    margin: 5px 0 15px 0;
+}
+
+.controls {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.controls label {
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.controls input[type="checkbox"] {
+    transform: scale(1.2);
+    margin-right: 8px;
+}
+
+.controls input[type="range"] {
+    width: 100%;
+    margin-top: 6px;
+}
+
+.controls button {
+    margin-top: 18px;
+    padding: 13px;
+    background: #ffffff;
+    color: #4e54c8;
+    font-size: 16px;
+    font-weight: bold;
+    border: none;
+    outline: none;
+    cursor: pointer;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.controls button:hover {
+    background: #f3f3f3;
+    transform: scale(1.05);
+}
+
+@media (max-width: 768px) {
+    .password-generator {
+        width: 90%;
+        padding: 25px;
+    }
+    .password-generator h2 {
+        font-size: 20px;
+    }
+    .output button {
+        padding: 10px 12px;
+    }
+}
+
+@media (max-width: 480px) {
+    body {
+        padding: 10px;
+    }
+    .password-generator {
+        padding: 20px;
+        width: 100%;
+    }
+    .output {
+        flex-direction: column;
+    }
+    .output button {
+        width: 100%;
+        padding: 12px;
+    }
+    .controls label {
+        font-size: 14px;
+    }
+    .controls button {
+        padding: 12px;
+        font-size: 15px;
+    }
+    .password-generator h2 {
+        font-size: 18px;
+    }
+}
