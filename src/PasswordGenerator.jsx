@@ -11,8 +11,6 @@ const PasswordGenerator=()=>{
   const passwordRef=useRef(null);
   const[copy,setCopy]=useState(true);
   const [strength, setStrength] = useState("");
-
-
   const getStrength = (password) => {
     let score = 0;
   
