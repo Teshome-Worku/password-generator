@@ -85,7 +85,7 @@ const PasswordGenerator=()=>{
             readOnly
             value={password}
             ref={passwordRef}
-            onKeyDown={keyPressed}
+            // onKeyDown={keyPressed}
 
             placeholder="Your password will appear here"
              />
@@ -150,11 +150,9 @@ const PasswordGenerator=()=>{
                 />Symbols(!@#$%)
             </label>
             {error&& <p style={{color:"red"}}>Please select at least one type of character</p>}
-            <button onClick={generatePassword}>Generate Password</button>
+            <button onClick={generatePassword} onKeyDown={keyPressed}>Generate Password</button>
         </div>
     </div>
   );
-
-
 };
 export default PasswordGenerator;
